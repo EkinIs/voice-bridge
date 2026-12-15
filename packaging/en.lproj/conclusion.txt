@@ -1,0 +1,3 @@
+Open Voice Bridge in Applications. Confirm the IPv4 address of your PS5 and start the relay. Enter the DNS addresses from the last step on the console.
+
+If connectivity fails, restore the previous PS5 DNS settings.

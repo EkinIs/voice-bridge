@@ -1,0 +1,262 @@
+{
+  "repository": "https://github.com/bol-van/zapret",
+  "commit": "5fa754d03113d290e6ce30dc9d0d08aa9d481612",
+  "tree": "3d5917f76359e73a37ea424922911075ff0a9354",
+  "files": {
+    "licenses/Zapret-MIT.txt": {
+      "upstream": "docs/LICENSE.txt",
+      "gitBlob": "6f8f4cc5082d73b677d0433fa7e90cff22db086c",
+      "sha256": "dcf5abd3e5d876c1065982871c0cec7368c0e61fc795c541798729516bb6b54f"
+    },
+    "tpws-source/BSDmakefile": {
+      "upstream": "tpws/BSDmakefile",
+      "gitBlob": "f2264198827e0e6f157c48ff7ad3640faec8f7bb",
+      "sha256": "8799c60ffc571cee74f0de73830b3c811bbd01506546c636645efe9e43de546e"
+    },
+    "tpws-source/Makefile": {
+      "upstream": "tpws/Makefile",
+      "gitBlob": "5e9dc13d4df21d8900d6c5ef96f341c7df53de0d",
+      "sha256": "24d58b3920a7d3e9e58555e7652d4c57e845fa40eab268b7168a9612c57e40fa"
+    },
+    "tpws-source/andr/_musl_license.txt": {
+      "upstream": "tpws/andr/_musl_license.txt",
+      "gitBlob": "5ae13c603d8874be68dfa351a21d162ae1b0775c",
+      "sha256": "fa4bea86d015ddeac4171fb8d04c388075751ac6805ca3ef763057856007a9b9"
+    },
+    "tpws-source/andr/getifaddrs.c": {
+      "upstream": "tpws/andr/getifaddrs.c",
+      "gitBlob": "74df4d6c6a211a600d5c2c2a0f674198c5f72e24",
+      "sha256": "1d69be9311220e95a26848c8f1b95b50de137716649b5b4099d37d13178dd76f"
+    },
+    "tpws-source/andr/ifaddrs.h": {
+      "upstream": "tpws/andr/ifaddrs.h",
+      "gitBlob": "a7298091f4a1be5ce822f91012b1c6491e6ce31e",
+      "sha256": "5bb2727954fb1a763cc2addf8d774f74d7d10cc88af38f0d26721aaeee3bc9c3"
+    },
+    "tpws-source/andr/netlink.c": {
+      "upstream": "tpws/andr/netlink.c",
+      "gitBlob": "ad61a2dcb7c6bd28c872f422ae18d2e6e27fb036",
+      "sha256": "96281bbeecb4c4d515a0ee65e7f25742f51c3ef0da9de602e6f29b26ef8be1b3"
+    },
+    "tpws-source/andr/netlink.h": {
+      "upstream": "tpws/andr/netlink.h",
+      "gitBlob": "939c56c34b22e69b184910082d7da7b6e4e0127e",
+      "sha256": "5c5e45a68a42b497b0ff4afe44cbfc66f7b3417459b33c745ed79581d1b60970"
+    },
+    "tpws-source/epoll-shim/include/sys/epoll.h": {
+      "upstream": "tpws/epoll-shim/include/sys/epoll.h",
+      "gitBlob": "f96c0f104dbef74eef3dfb483b97e659c9af717e",
+      "sha256": "32b546cff8b2ff73cf436aff02670964da04ff33122a0e627969513ba16dde85"
+    },
+    "tpws-source/epoll-shim/src/epoll.c": {
+      "upstream": "tpws/epoll-shim/src/epoll.c",
+      "gitBlob": "7b11653f4bc4426d995ea5805cee912b07da60d9",
+      "sha256": "5e28e53d4e630281044d37945e2230c53c0f62776bc2cd95e239c6e73c1b090a"
+    },
+    "tpws-source/epoll-shim/src/epoll_shim_ctx.c": {
+      "upstream": "tpws/epoll-shim/src/epoll_shim_ctx.c",
+      "gitBlob": "ac89f5fcc2970a7db3667ea4dc0047738d530332",
+      "sha256": "dbfba715418ea427b8b0c1375fb77bb2646ad6b8618c6d9e658599ff59fcb6ef"
+    },
+    "tpws-source/epoll-shim/src/epoll_shim_ctx.h": {
+      "upstream": "tpws/epoll-shim/src/epoll_shim_ctx.h",
+      "gitBlob": "01ae19a777758f24bb64ed6c7ebc931a730b9e5b",
+      "sha256": "57b6a9148f48dcf98ad04cd8da8bde0c53df193c65b58643f63ab5fbcac7db7b"
+    },
+    "tpws-source/epoll-shim/src/epollfd_ctx.c": {
+      "upstream": "tpws/epoll-shim/src/epollfd_ctx.c",
+      "gitBlob": "baf3dc28568856a5945706f2fec106bd0a795c3f",
+      "sha256": "677653f3ce1d219e3f3e7c7eab285f8f0f90e824562c4efd97d5e764c335ad52"
+    },
+    "tpws-source/epoll-shim/src/epollfd_ctx.h": {
+      "upstream": "tpws/epoll-shim/src/epollfd_ctx.h",
+      "gitBlob": "1af7195abfb7aa9564acdbc62ea14bdb17f27241",
+      "sha256": "97cc061415715e49a0ba6dd057e3fdb724da0b9ce6348b32e5c4226c1b32c9c3"
+    },
+    "tpws-source/epoll-shim/src/eventfd_ctx.h": {
+      "upstream": "tpws/epoll-shim/src/eventfd_ctx.h",
+      "gitBlob": "3e5bb5573ead3093c7b919a3969e4c6ae76767d2",
+      "sha256": "7c3067b72f2ee2b782aa9e1949ab054d7ea5211711239d769ffcf7597af920d9"
+    },
+    "tpws-source/epoll-shim/src/fix.c": {
+      "upstream": "tpws/epoll-shim/src/fix.c",
+      "gitBlob": "6fbd3f59b9f883b1ee4cb13cb9907829a92b1cd2",
+      "sha256": "d04a4405573e9c399a183abe92fbb2946174010d4802c8e82dbd03234ef1a3db"
+    },
+    "tpws-source/epoll-shim/src/fix.h": {
+      "upstream": "tpws/epoll-shim/src/fix.h",
+      "gitBlob": "ebefc14bb6592b5c58bdadbd9091cb5e4d4c0751",
+      "sha256": "a0794b382534665dd571a5efb64deceb4c7c500be6f19470043bb24c3f72ddf4"
+    },
+    "tpws-source/epoll-shim/src/signalfd_ctx.h": {
+      "upstream": "tpws/epoll-shim/src/signalfd_ctx.h",
+      "gitBlob": "8623f63065bd242f6e28b130a9bec20fcd895384",
+      "sha256": "75b7fa0ac7fc2b474e407d27327d468c4d56dc03c938a2f318deb1da37349425"
+    },
+    "tpws-source/epoll-shim/src/timerfd_ctx.h": {
+      "upstream": "tpws/epoll-shim/src/timerfd_ctx.h",
+      "gitBlob": "8b4150754f2493a1a95744df33ee7e748a92c714",
+      "sha256": "935550c65da230b039b02cc7fcad8983669c5372d9122d8530f883482cf35332"
+    },
+    "tpws-source/gzip.c": {
+      "upstream": "tpws/gzip.c",
+      "gitBlob": "a3e4eb76937781726fd03c60b19e941bab35bc42",
+      "sha256": "70bc965681068a6ac2f1cdfc4244ea1ec73f2780dcef6b4c87e73993e7effdf1"
+    },
+    "tpws-source/gzip.h": {
+      "upstream": "tpws/gzip.h",
+      "gitBlob": "15e30d2e6005c5a901ebed0b83a59dc7184cc07c",
+      "sha256": "11d89970da7dd0124b4c44e6b600dcdee5ff7d4ff8a3c3e9ef8471b7c820da1a"
+    },
+    "tpws-source/helpers.c": {
+      "upstream": "tpws/helpers.c",
+      "gitBlob": "64461ac1145ee32689270da1a79013ebd4dc4866",
+      "sha256": "4c0e754b86d7c62247f009d0fb48e9eb058b1868f75c555ddb7cca21068c2bee"
+    },
+    "tpws-source/helpers.h": {
+      "upstream": "tpws/helpers.h",
+      "gitBlob": "271c3aeac7038d4b5e241e6adb51d6729397f988",
+      "sha256": "e16860ac82ba0f34454b5e688559b7b71feaec9c1f7bab09c0de513c5b529f88"
+    },
+    "tpws-source/hostlist.c": {
+      "upstream": "tpws/hostlist.c",
+      "gitBlob": "631f41f3212fc3bac0439de6901cc6719779e8b0",
+      "sha256": "ee7d78c4cbb0f54bbdbba27c02837a19ed3ba2b20ef6b89d212f0e8c4088467c"
+    },
+    "tpws-source/hostlist.h": {
+      "upstream": "tpws/hostlist.h",
+      "gitBlob": "954d0cb9ee46fbfc4b26d4fa86553adec0f43603",
+      "sha256": "f9ab9aa124bfb0a9e785fd68794bf709fd9e5b30db004edd58fcbc20060adccf"
+    },
+    "tpws-source/ipset.c": {
+      "upstream": "tpws/ipset.c",
+      "gitBlob": "4be5aede893be97725ed72b95143f6744217d73f",
+      "sha256": "b1e8d6d857f4e0ded75cb8f6498cad8254c587b8d0724950d592db8e26d962be"
+    },
+    "tpws-source/ipset.h": {
+      "upstream": "tpws/ipset.h",
+      "gitBlob": "b711ac5048be54f6c7be4f131a3904d98cd73de5",
+      "sha256": "95525bcbf1d711a807f01e4df1e8acd0d1ea9037910cab16b6a591705d280797"
+    },
+    "tpws-source/kavl.h": {
+      "upstream": "tpws/kavl.h",
+      "gitBlob": "f3520fd79d55c390f6c7da4c85d85334d8b7e444",
+      "sha256": "9ab6853ff9765b4f274a326bb599d6d59e0b2b963b42115bbcda95e7ee985bd5"
+    },
+    "tpws-source/linux_compat.h": {
+      "upstream": "tpws/linux_compat.h",
+      "gitBlob": "d706ebf334183480e8389ba2efacdd1c1c7eeae4",
+      "sha256": "f69bc39337832baacc95f9015d41a7ff670a6607136cd199aeb26489bc75a9d8"
+    },
+    "tpws-source/macos/net/pfvar.h": {
+      "upstream": "tpws/macos/net/pfvar.h",
+      "gitBlob": "e6f6b6e4a3b90d9bf21cd648e87ab8b7a524f967",
+      "sha256": "f36c615a79f7fe24f108ebb2d86b08d300e3feafe565471d248ac36ab95e13cd"
+    },
+    "tpws-source/macos/sys/tree.h": {
+      "upstream": "tpws/macos/sys/tree.h",
+      "gitBlob": "697fddfafa15f547098cc908b8d9eb39d3eb5c92",
+      "sha256": "b112211b3fc40e84864ff1869443943e0cf14bb4b01e882fc3104a8dac75cc88"
+    },
+    "tpws-source/params.c": {
+      "upstream": "tpws/params.c",
+      "gitBlob": "0690e68fd01af8bac504f8aaa8c0228b24cd899c",
+      "sha256": "1fcd55cbc651c6d1c840cb2dd783b1f2a25d4f56aa9dcc0ef6b7b7d92c7c0199"
+    },
+    "tpws-source/params.h": {
+      "upstream": "tpws/params.h",
+      "gitBlob": "a0f2a1118a20d0b508566e2cac5b3019f182b36a",
+      "sha256": "9bc51c1d262c0c4334ea56bd5ece7759d387bcddd343504bf0a81cb7c6b15095"
+    },
+    "tpws-source/pools.c": {
+      "upstream": "tpws/pools.c",
+      "gitBlob": "63ccaf0f357cd00685cad3217ab1f1a44fd53dcc",
+      "sha256": "b8ff2d6576a8a0018e12137688530cd7acd1a078964e99cfce7f6aabf39bf4f3"
+    },
+    "tpws-source/pools.h": {
+      "upstream": "tpws/pools.h",
+      "gitBlob": "361a66c0b20047ad59448b7659b9a4ac1b13e4ba",
+      "sha256": "7d286e4c40844f42b1ff1f30dd3535d0be42f0395a377514fbd5373a31b48427"
+    },
+    "tpws-source/protocol.c": {
+      "upstream": "tpws/protocol.c",
+      "gitBlob": "2668d4df90c27e848db2103b5c6c45d0e9415b9c",
+      "sha256": "7801bdfc59a2fcb83187bb26bcfc24661865f176f8a9875e62bdfa6a70bab343"
+    },
+    "tpws-source/protocol.h": {
+      "upstream": "tpws/protocol.h",
+      "gitBlob": "7bd0cf4104cbbbf4dc23a3d542e56e4a969d724f",
+      "sha256": "360017c16c160cf97ea8999fbe5d2b9b765f2bf077314a37e1246f80118397f1"
+    },
+    "tpws-source/redirect.c": {
+      "upstream": "tpws/redirect.c",
+      "gitBlob": "58491ecc283d86adf952632a2e759bd18181f401",
+      "sha256": "a579c2aceb676ff57786ef52976e8c783aa319e2a326319b24f7872b1adb674a"
+    },
+    "tpws-source/redirect.h": {
+      "upstream": "tpws/redirect.h",
+      "gitBlob": "ee46267c6644f071b5b6c7722aa2202c5cb698ff",
+      "sha256": "44fb844f490fe6279d8da6f358a333b90e2f87f87d73450320355a2a42bd7482"
+    },
+    "tpws-source/resolver.c": {
+      "upstream": "tpws/resolver.c",
+      "gitBlob": "28726040604c7c6cae644b7c2c8cb83c4446faa9",
+      "sha256": "d21ec155e1c7bd75fddc87a4d11a8b194f606e8a92fc434ccbba85a9d01f7d03"
+    },
+    "tpws-source/resolver.h": {
+      "upstream": "tpws/resolver.h",
+      "gitBlob": "d27c578f34f0d91f7f133bc7f9de6b631781f2a3",
+      "sha256": "7357789c3848e54becbd1410eb28cf208c341f195e030bb0297f36862de9b378"
+    },
+    "tpws-source/sec.c": {
+      "upstream": "tpws/sec.c",
+      "gitBlob": "ed6bd4d3ab76484d77d47a37dc4d523d44bd4233",
+      "sha256": "a869bd347a8b540a1a924787722aa18f9c47f0f9543584715864c55624bb0bd4"
+    },
+    "tpws-source/sec.h": {
+      "upstream": "tpws/sec.h",
+      "gitBlob": "ea2dbf976625e9d86d9faa1f7ec56ee548a72d84",
+      "sha256": "7879735b8689dc645414ee6a4edb351ef50dc1c43ee22931ee97aca0be19e311"
+    },
+    "tpws-source/socks.h": {
+      "upstream": "tpws/socks.h",
+      "gitBlob": "5c9feb0681142b0af5ea6fce776647c07e6f6fc3",
+      "sha256": "00372f214f93187365fc86c56d1447be5cafc65c17fb6ff77acfe338500cd446"
+    },
+    "tpws-source/tamper.c": {
+      "upstream": "tpws/tamper.c",
+      "gitBlob": "8e9175623a70f9264007500ae0dbd279ab792ae7",
+      "sha256": "eaf87722b91ba1fd7cfbbfcf5103397edaae82899385548368b48cd5f1c20c12"
+    },
+    "tpws-source/tamper.h": {
+      "upstream": "tpws/tamper.h",
+      "gitBlob": "5b5aabf4e5715811233b9b5e3adb01aae5fe97db",
+      "sha256": "19cd52274f6afe6ac0ff0f49e40c7e613cc2127cbb616b79581c202b86f069c5"
+    },
+    "tpws-source/tpws.c": {
+      "upstream": "tpws/tpws.c",
+      "gitBlob": "69e6d3922c1756f11be078f86071205bcc2453ea",
+      "sha256": "41d9883d7f27ae9b51b82d17bf4014001c034190368d6bbad14eb75f1fede1c4"
+    },
+    "tpws-source/tpws.h": {
+      "upstream": "tpws/tpws.h",
+      "gitBlob": "baa7d60eb3efb72220746d399843bd00eab61227",
+      "sha256": "5b8cd8be4dc88982155849a08eedfa3089ca4d708021caff993a7363ac13b0d3"
+    },
+    "tpws-source/tpws_conn.c": {
+      "upstream": "tpws/tpws_conn.c",
+      "gitBlob": "f74952a44887635a36e2151477d4e9e1137f0c84",
+      "sha256": "3c3100590d6cccd469ad4e38dccdc5f0acd4223ca4ee06b2080acac54628dc86"
+    },
+    "tpws-source/tpws_conn.h": {
+      "upstream": "tpws/tpws_conn.h",
+      "gitBlob": "9c81550c6d0e6619c6bb671a97d181fc330d0163",
+      "sha256": "fa9b5d4fa753e607c2025dd3759b422baa595d611a67c3817edd0e14921996d3"
+    },
+    "tpws-source/uthash.h": {
+      "upstream": "tpws/uthash.h",
+      "gitBlob": "9a396b6179fc3cd3dbf45afd86b17d60d6942742",
+      "sha256": "f7b019cc0b3a47b95250587325af446d6356bf12b2f5da2a59522e436bf665ce"
+    }
+  }
+}

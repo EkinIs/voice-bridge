@@ -1,0 +1,2 @@
+"NSLocalNetworkUsageDescription" = "During setup, Voice Bridge sends a PlayStation discovery message on your local network to find your PS5.";
+"NSAppleEventsUsageDescription" = "Voice Bridge requests administrator approval to start and stop the relay.";

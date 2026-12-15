@@ -1,0 +1,10 @@
+Voice Bridge   /   0.8.0 Beta 1
+Apple Silicon • macOS 13 or later • Preview
+
+For first installations only. Existing installations are preserved.
+
+With administrator approval, the installer adds Voice Bridge to Applications and the relay components to the system Library. The service stays off. Your router and system DNS settings stay unchanged.
+
+Verify the PS5 address before starting. The relay uses ports 53, 80 and 443 on your Mac’s local address. Use only on a trusted home network.
+
+This build has no Developer ID signature or Apple notarization. Keep macOS protections enabled.

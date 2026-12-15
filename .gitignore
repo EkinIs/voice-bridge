@@ -1,0 +1,10 @@
+/build/
+/dist/
+/licenses/dependencies/
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+*.p12
+*.mobileprovision
+.env*

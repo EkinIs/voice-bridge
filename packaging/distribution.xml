@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+  <title>Voice Bridge</title>
+  <welcome file="welcome.txt"/>
+  <readme file="notices.txt"/>
+  <conclusion file="conclusion.txt"/>
+  <options customize="never" require-scripts="false" hostArchitectures="arm64"/>
+  <domains enable_anywhere="false" enable_currentUserHome="false" enable_localSystem="true"/>
+  <volume-check><allowed-os-versions><os-version min="13.0"/></allowed-os-versions></volume-check>
+  <choices-outline><line choice="relay"/></choices-outline>
+  <choice id="relay" visible="false" title="Voice Bridge">
+    <pkg-ref id="tr.voicebridge.relay.installer"/>
+  </choice>
+  <pkg-ref id="tr.voicebridge.relay.installer" version="0.8.0">relay.pkg</pkg-ref>
+</installer-gui-script>

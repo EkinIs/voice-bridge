@@ -1,0 +1,10 @@
+Voice Bridge   /   0.8.0 Beta 1
+Apple Silicon • macOS 13 ve üzeri • Test sürümü
+
+Bu yükleyici yalnızca ilk kurulum içindir. Önceki kurulumun üzerine yazmaz.
+
+Yönetici onayı ile Uygulamalar klasörüne Voice Bridge uygulamasını ve sistem kitaplığına aktarıcı bileşenlerini kurar. Servis kendiliğinden başlamaz. Modem ve sistem DNS ayarları değiştirilmez.
+
+Uygulamayı açıp PS5 adresini doğrulayın. Başlat komutu Mac’in yerel ağ adresinde 53, 80 ve 443 numaralı portları kullanır. Yalnızca güvendiğiniz ev ağında kullanın.
+
+Bu sürümde Developer ID imzası ve Apple noter onayı yoktur. macOS korumalarını devre dışı bırakmayın.

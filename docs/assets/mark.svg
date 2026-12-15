@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="name">
+  <title id="name">Voice Bridge</title>
+  <rect width="128" height="128" rx="30" fill="#1558dd"/>
+  <g stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round">
+    <path d="M19 73v9m15-31v37m15-48v24m30-24v24m15-13v37m15-15v9"/>
+    <path stroke="#92efff" d="M64 36v19"/>
+  </g>
+  <circle cx="64" cy="84" r="7" fill="#92efff"/>
+</svg>

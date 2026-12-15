@@ -1,0 +1,35 @@
+{
+  "modules": [
+    {
+      "module": "github.com/miekg/dns",
+      "version": "v1.1.72",
+      "licenseDirectory": "source/vendor/github.com/miekg/dns"
+    },
+    {
+      "module": "golang.org/x/mod",
+      "version": "v0.34.0",
+      "licenseDirectory": "source/vendor/golang.org/x/mod"
+    },
+    {
+      "module": "golang.org/x/net",
+      "version": "v0.52.0",
+      "licenseDirectory": "source/vendor/golang.org/x/net"
+    },
+    {
+      "module": "golang.org/x/sync",
+      "version": "v0.20.0",
+      "licenseDirectory": "source/vendor/golang.org/x/sync"
+    },
+    {
+      "module": "golang.org/x/sys",
+      "version": "v0.47.0",
+      "licenseDirectory": "source/vendor/golang.org/x/sys"
+    },
+    {
+      "module": "golang.org/x/tools",
+      "version": "v0.43.0",
+      "licenseDirectory": "source/vendor/golang.org/x/tools"
+    }
+  ],
+  "notice": "DNS projesinin mevcut vendored bağımlılıkları; her modül kendi lisans dosyalarıyla korunur."
+}

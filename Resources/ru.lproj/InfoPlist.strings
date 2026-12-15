@@ -1,0 +1,2 @@
+"NSLocalNetworkUsageDescription" = "Во время настройки Voice Bridge отправляет запрос PlayStation в локальную сеть для поиска PS5.";
+"NSAppleEventsUsageDescription" = "Для запуска и остановки ретранслятора Voice Bridge запрашивает права администратора.";

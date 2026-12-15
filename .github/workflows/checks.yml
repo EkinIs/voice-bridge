@@ -1,0 +1,25 @@
+name: ARM64 checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  macos:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: source/go.mod
+          cache: false
+      - name: Test and build without installing
+        run: |
+          test "$(uname -m)" = arm64
+          bash scripts/test.sh
+          bash scripts/build.sh
+          (cd build && shasum -a 256 -c SHA256SUMS)
+          bash scripts/package.sh
+          bash scripts/install.sh --plan
+          bash scripts/uninstall.sh --plan

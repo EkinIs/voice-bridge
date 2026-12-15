@@ -1,0 +1,2 @@
+"NSLocalNetworkUsageDescription" = "设置时，Voice Bridge 会在局域网内发送 PlayStation 发现请求，以查找你的 PS5。";
+"NSAppleEventsUsageDescription" = "Voice Bridge 需要管理员授权才能启动和停止转发服务。";
