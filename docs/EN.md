@@ -8,6 +8,11 @@
 
 [Installation](#installation) · [Security](../SECURITY.md) · [Notices](NOTICES.md)
 
+> [!TIP]
+> **Your PS5 can stay online when your Mac is off.** Your router remains the gateway. If the Mac stops responding, the PS5 may automatically use the secondary DNS server for games, PlayStation Store and YouTube. **Discord through Voice Bridge requires the Mac to be on and the relay running.**
+>
+> Automatic fallback was observed over a week on one home network with Google DNS (`8.8.8.8`). Results may vary by network. If connectivity suffers, set DNS to **Automatic** on the PS5 or restore your previous settings.
+
 **[Download the beta · macOS ARM64](https://github.com/EkinIs/voice-bridge/releases/tag/v0.8.0-beta.1)**
 
 > [!IMPORTANT]

@@ -8,6 +8,11 @@
 
 [Kurulum](#kurulum) · [Test planı](docs/TEST.md) · [Güvenlik](SECURITY.md) · [Sürüm notları](CHANGELOG.md)
 
+> [!TIP]
+> **Mac kapalıyken PS5 internete bağlı kalabilir.** PS5’in ağ geçidi modemdir. Mac yanıt vermediğinde PS5, ikincil DNS’i otomatik kullanarak oyunlara, PlayStation Store’a ve YouTube’a erişmeye devam edebilir. **Voice Bridge üzerinden Discord bağlantısı için Mac açık ve aktarıcı çalışır durumda olmalıdır.**
+>
+> Bir ev ağında Google DNS (`8.8.8.8`) ile bir haftalık kullanımda otomatik geçiş gözlendi. Geçiş her ağda aynı şekilde çalışmayabilir. Bağlantı aksarsa PS5’te DNS’i **Otomatik** yapın veya önceki ayarları geri yükleyin.
+
 **[Beta paketini indir · macOS ARM64](https://github.com/EkinIs/voice-bridge/releases/tag/v0.8.0-beta.1)**
 
 > [!IMPORTANT]

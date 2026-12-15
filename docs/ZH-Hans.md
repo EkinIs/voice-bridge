@@ -6,6 +6,11 @@
 
 Voice Bridge 让搭载 Apple 芯片的 Mac 为 PS5 处理 DNS 查询，并转发部分 Discord TCP 连接。路由器仍是默认网关，游戏流量和语音 UDP 数据直接通过路由器传输。
 
+> [!TIP]
+> **Mac 关机后，PS5 仍有可能正常上网。** 路由器仍是默认网关。当 Mac 无响应时，PS5 可能会自动使用备用 DNS，继续访问在线游戏、PlayStation Store 和 YouTube。**要通过 Voice Bridge 连接 Discord，Mac 必须保持开机，且转发服务必须正在运行。**
+>
+> 在一个家庭网络中，使用 Google DNS（`8.8.8.8`）一周期间观察到了自动切换。不同网络的表现可能有所不同。如遇连接问题，请在 PS5 上将 DNS 设为“自动”或恢复原来的设置。
+
 **[下载测试版 · macOS ARM64](https://github.com/EkinIs/voice-bridge/releases/tag/v0.8.0-beta.1)**
 
 > **0.8.0-beta.1 测试版，适用于 macOS 13 及以上版本。** 0.7.3 版曾在土耳其的一个家庭网络中成功发现 PS5 并连接 Discord。其他地区及网络环境的可用性尚未验证。本项目独立开发，与索尼及 Discord 无隶属关系。
